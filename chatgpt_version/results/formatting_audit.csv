@@ -1,0 +1,9 @@
+Feature,Empty cells,Text missing markers,Quoted numbers,Decimal commas,Units in values,Text zero
+Pregnancies,0,25,43,0,0,0
+Glucose,15,19,0,0,66,0
+BloodPressure,17,4,0,0,67,0
+SkinThickness,0,0,0,0,0,0
+Insulin,47,0,0,0,0,16
+BMI,0,21,0,27,58,0
+DiabetesPedigreeFunction,0,0,37,82,0,0
+Age,0,0,0,0,0,0

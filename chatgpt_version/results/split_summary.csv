@@ -1,0 +1,5 @@
+Split,Set,Records,Non-diabetic,Diabetic
+70/30,Train,537,350,187
+70/30,Test,231,150,81
+80/20,Train,614,400,214
+80/20,Test,154,100,54

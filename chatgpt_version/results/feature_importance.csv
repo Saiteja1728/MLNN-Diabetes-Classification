@@ -1,0 +1,33 @@
+Model,Split,Feature,Importance,Measure
+Random Forest,70/30,SkinThickness,0.05200032622366067,Impurity-based
+Random Forest,70/30,BloodPressure,0.05563834216580715,Impurity-based
+Random Forest,70/30,Pregnancies,0.0779310225550152,Impurity-based
+Random Forest,70/30,DiabetesPedigreeFunction,0.08286618441984839,Impurity-based
+Random Forest,70/30,Insulin,0.08290738773354446,Impurity-based
+Random Forest,70/30,Age,0.14198351646348845,Impurity-based
+Random Forest,70/30,BMI,0.16235073451635681,Impurity-based
+Random Forest,70/30,Glucose,0.34432248592227876,Impurity-based
+XGBoost,70/30,BloodPressure,0.03126886859536171,Gain-based
+XGBoost,70/30,DiabetesPedigreeFunction,0.04748658835887909,Gain-based
+XGBoost,70/30,SkinThickness,0.06980676203966141,Gain-based
+XGBoost,70/30,Pregnancies,0.09645465761423111,Gain-based
+XGBoost,70/30,BMI,0.1356183886528015,Gain-based
+XGBoost,70/30,Age,0.1451788693666458,Gain-based
+XGBoost,70/30,Insulin,0.18181392550468445,Gain-based
+XGBoost,70/30,Glucose,0.2923719882965088,Gain-based
+Random Forest,80/20,BloodPressure,0.036243096536097134,Impurity-based
+Random Forest,80/20,Pregnancies,0.039488501758144896,Impurity-based
+Random Forest,80/20,SkinThickness,0.041714793005385026,Impurity-based
+Random Forest,80/20,DiabetesPedigreeFunction,0.07167101041902704,Impurity-based
+Random Forest,80/20,Insulin,0.07629860522527301,Impurity-based
+Random Forest,80/20,Age,0.13640099078910586,Impurity-based
+Random Forest,80/20,BMI,0.19488762545826838,Impurity-based
+Random Forest,80/20,Glucose,0.40329537680869865,Impurity-based
+XGBoost,80/20,BloodPressure,0.039048049598932266,Gain-based
+XGBoost,80/20,DiabetesPedigreeFunction,0.0585915707051754,Gain-based
+XGBoost,80/20,SkinThickness,0.06084873899817467,Gain-based
+XGBoost,80/20,Pregnancies,0.06335912644863129,Gain-based
+XGBoost,80/20,Age,0.148473858833313,Gain-based
+XGBoost,80/20,BMI,0.1586972326040268,Gain-based
+XGBoost,80/20,Insulin,0.16017600893974304,Gain-based
+XGBoost,80/20,Glucose,0.31080541014671326,Gain-based

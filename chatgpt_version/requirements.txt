@@ -1,0 +1,9 @@
+# Tested with Python 3.12
+pandas==2.2.3
+numpy==2.3.5
+openpyxl==3.1.5
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+xgboost==3.4.1
+joblib==1.5.3

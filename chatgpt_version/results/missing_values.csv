@@ -1,0 +1,9 @@
+Feature,Missing before invalid-value checks,Invalid values replaced,Missing count,Missing percentage
+Pregnancies,25,0,25,3.2552083333333335
+Glucose,34,5,39,5.078125
+BloodPressure,21,42,63,8.203125
+SkinThickness,0,227,227,29.557291666666668
+Insulin,47,363,410,53.385416666666664
+BMI,20,10,30,3.90625
+DiabetesPedigreeFunction,0,0,0,0.0
+Age,0,2,2,0.26041666666666663

@@ -1,0 +1,5 @@
+Model,Split,n_estimators,min_samples_split,min_samples_leaf,max_features,max_depth,class_weight,subsample,scale_pos_weight,reg_lambda,reg_alpha,min_child_weight,learning_rate,gamma,colsample_bytree
+Random Forest,70/30,200,10.0,6.0,sqrt,8,balanced_subsample,,,,,,,,
+XGBoost,70/30,150,,,,5,,1.0,3.0,10.0,0.1,7.0,0.01,0.1,0.8
+Random Forest,80/20,200,5.0,4.0,log2,5,balanced_subsample,,,,,,,,
+XGBoost,80/20,150,,,,5,,1.0,3.0,10.0,0.1,7.0,0.01,0.1,0.8

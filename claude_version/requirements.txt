@@ -1,0 +1,13 @@
+# Tested with Python 3.13 (3.10 or newer should also work with these libraries).
+# Install with:  pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+openpyxl==3.1.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+# Only needed for the Jupyter Notebook route (see README):
+jupyterlab
+ipykernel
